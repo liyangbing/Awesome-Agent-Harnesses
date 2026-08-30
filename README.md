@@ -108,6 +108,22 @@ hermes postinstall  # optional: installs Node.js, browser, ripgrep, ffmpeg
 
 ---
 
+### SandBase Harness
+
+*Local-first, self-hosted TypeScript agent runtime with persistent sessions, sandboxed tool execution, MCP integration, memory, credentials, audit/replay, and a built-in Console. Apache-2.0 licensed.*
+
+**Links:** [GitHub](https://github.com/sandbaseai/sandbase-harness) · [Installation](https://github.com/sandbaseai/sandbase-harness/blob/main/llms-install.md) · [Showcase](https://github.com/deepseek-ai/deepseek-harness/discussions/1918) · [Release v0.3.8](https://github.com/sandbaseai/sandbase-harness/releases/tag/v0.3.8)
+
+**Quick start:**
+```bash
+git clone --branch v0.3.8 --depth 1 https://github.com/sandbaseai/sandbase-harness.git
+cd sandbase-harness && npm ci && npm run build
+```
+
+📄 [Full SandBase Harness data →](data/sandbase-harness.md)
+
+---
+
 ### OpenClaw
 
 *Open-source agent orchestration platform. 145K+ GitHub stars. Self-hosted gateway daemon, multi-agent fleets, 13K+ skills in ClawHub, and multi-platform channel bindings. BYO API key.*
